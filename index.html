@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Samxz</title>
+<style>
+* {margin:0; padding:0; box-sizing:border-box; font-family:Arial,sans-serif; scroll-behavior:smooth;}
+body {background:linear-gradient(to right,#020617,#0f172a); color:white;}
+header{display:flex; justify-content:space-between; padding:20px 50px; position:sticky; top:0; background:rgba(0,0,0,0.7); backdrop-filter:blur(10px);}
+header nav a{margin:0 12px;color:white;text-decoration:none;transition:.3s;}
+header nav a:hover{color:#38bdf8;}
+.home{text-align:center;padding:120px 20px;animation:fadeIn 1.5s ease;}
+.home h1{font-size:45px;}
+.home p{margin-top:10px;opacity:.8;}
+.btn{display:inline-block;margin-top:25px;padding:12px 25px;background:#38bdf8;color:black;text-decoration:none;border-radius:8px;transition:.3s;}
+.btn:hover{transform:scale(1.1);}
+section{padding:70px 20px;text-align:center;animation:fadeIn 1.2s ease;}
+.cards{display:flex;justify-content:center;gap:25px;flex-wrap:wrap;margin-top:30px;}
+.card{background:#1e293b;padding:25px;border-radius:15px;width:220px;transition:.3s;}
+.card:hover{transform:translateY(-10px);background:#334155;}
+.whatsapp-btn{display:inline-block;margin-top:20px;padding:14px 25px;background:#25D366;color:white;text-decoration:none;border-radius:8px;font-weight:bold;transition:.3s;}
+.whatsapp-btn:hover{transform:scale(1.1);}
+.float-whatsapp{position:fixed;bottom:20px;right:20px;background:#25D366;color:white;padding:15px 18px;border-radius:50%;font-size:22px;text-decoration:none;box-shadow:0 0 15px rgba(0,0,0,0.5);transition:.3s;}
+.float-whatsapp:hover{transform:scale(1.2);}
+footer{padding:20px;text-align:center;background:#020617;margin-top:20px;}
+@keyframes fadeIn{from{opacity:0;transform:translateY(20px);}to{opacity:1;transform:translateY(0);}}
+</style>
+</head>
+<body>
+<header><h2>Digital Samxz</h2><nav><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a></nav></header>
+<section id="home" class="home"><h1>I Create Modern Websites 🚀</h1><p>Helping businesses grow online with stunning websites</p><a href="#contact" class="btn">Get Started</a></section>
+<section id="about"><h2>About Me</h2><p>Hello! I'm Samiksha, a web developer. I create modern and professional websites for businesses.</p></section>
+<section id="services"><h2>My Services</h2><div class="cards"><div class="card"><h3>Basic Website</h3><p>Perfect for small businesses</p><p>₹2000</p></div><div class="card"><h3>Premium Website</h3><p>Advanced design + animations</p><p>₹5000</p></div><div class="card"><h3>Landing Page</h3><p>Best for ads & marketing</p><p>₹1500</p></div></div></section>
+<section id="portfolio"><h2>My Work</h2><div class="cards"><div class="card">Salon Website</div><div class="card">Cafe Website</div><div class="card">Gym Website</div><div class="card">E-commerce Store</div><div class="card">Corporate Website</div><div class="card">Portfolio Website</div><div class="card">Blog Platform</div><div class="card">Online Booking</div><div class="card">Restaurant Menu</div></div></section>
+<section id="contact"><h2>Contact Me</h2><p>Let's build your website!</p><a href="https://wa.me/919890114995?text=Hi%20I%20want%20to%20book%20a%20website%20service.%20Please%20share%20pricing%20and%20timeline." target="_blank" class="whatsapp-btn">Chat on WhatsApp</a></section>
+<footer><p>© 2026 Digital Samxz</p></footer>
+<a href="https://wa.me/919890114995?text=Hi%20I%20want%20to%20book%20a%20website%20service.%20Please%20share%20pricing%20and%20timeline." class="float-whatsapp" target="_blank">💬</a>
+</body>
+</html>
